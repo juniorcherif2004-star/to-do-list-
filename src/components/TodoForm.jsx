@@ -12,7 +12,7 @@ export function TodoForm({ onAddTodo }) {
   const handleKeyDown = (e) => {
     if (e.key === 'Enter') {
       handleSubmit();
-    }
+    }p
   };
 
   return (
